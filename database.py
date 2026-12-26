@@ -6,7 +6,7 @@ from sqlalchemy.orm import declarative_base
 #     "mysql+pymysql://root:Sohel%4012@127.0.0.1:3306/todoapplication"
 # )
 
-SQLALCHEMY_DATABASE_URL = "sqlite:///./todosapp.db"
+SQLALCHEMY_DATABASE_URL = "postgresql://postgres.mzqqykhyqgfgcgkqgsut:Sohelmahamud@aws-1-us-west-2.pooler.supabase.com:5432/postgres"
 
 engine = create_engine(SQLALCHEMY_DATABASE_URL)
 
